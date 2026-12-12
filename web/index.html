@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Decision Memory: extractive, cited answers over GeltraxGT project decisions. No LLM.">
+  <title>Decision Memory — GeltraxGT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="masthead">
+    <div class="wrap">
+      <p class="eyebrow">Crazy Concepts · GeltraxGT</p>
+      <h1>Decision Memory</h1>
+      <p class="honest-label" id="honest-label">
+        Extractive RAG over GeltraxGT project decisions — cited answers, no LLM.
+        Every answer below is a recorded decision quoted from its source; nothing
+        here is generated, and when there is no record, this page says so.
+      </p>
+
+      <dl class="stats" id="corpus-stats" aria-label="Corpus statistics">
+        <div class="stat">
+          <dt>Documents indexed</dt>
+          <dd id="stat-documents">—</dd>
+        </div>
+        <div class="stat">
+          <dt>Decisions recorded</dt>
+          <dd id="stat-decisions">—</dd>
+        </div>
+        <div class="stat">
+          <dt>Repositories</dt>
+          <dd id="stat-repos">—</dd>
+        </div>
+        <div class="stat stat--wide">
+          <dt>Index generated</dt>
+          <dd id="stat-generated">—</dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <!-- Immediate loading skeleton: present in the HTML itself, so the page
+         is never blank while ../data/index.json is fetched. app.js hides it
+         once the index loads (or replaces it with the error state). -->
+    <section id="loading-state" class="loading" role="status" aria-label="Loading decision index">
+      <p class="loading-text">Loading decision index…</p>
+      <div class="skeleton" aria-hidden="true">
+        <div class="skeleton-bar skeleton-bar--title"></div>
+        <div class="skeleton-bar"></div>
+        <div class="skeleton-bar skeleton-bar--short"></div>
+        <div class="skeleton-card">
+          <div class="skeleton-bar skeleton-bar--title"></div>
+          <div class="skeleton-bar"></div>
+          <div class="skeleton-bar"></div>
+          <div class="skeleton-bar skeleton-bar--short"></div>
+        </div>
+        <div class="skeleton-card">
+          <div class="skeleton-bar skeleton-bar--title"></div>
+          <div class="skeleton-bar"></div>
+          <div class="skeleton-bar skeleton-bar--short"></div>
+        </div>
+      </div>
+    </section>
+
+    <noscript>
+      <section class="notice notice--error" aria-label="JavaScript required">
+        <h2>JavaScript is required</h2>
+        <p>
+          Decision Memory searches the decision index in your browser, so it
+          needs JavaScript enabled. No data leaves this page either way — the
+          retrieval runs entirely client-side.
+        </p>
+      </section>
+    </noscript>
+
+    <!-- Designed error state: shown by app.js if the index cannot be fetched. -->
+    <section id="error-state" class="notice notice--error" role="alert" hidden>
+      <h2>Could not load the decision index</h2>
+      <p id="error-message">
+        The decision index could not be fetched, so there is nothing honest to
+        show yet. This usually means the page is being opened as a local file
+        (browsers block fetching neighbouring files) or the index has not been
+        built and published yet.
+      </p>
+      <p class="notice-detail" id="error-detail"></p>
+      <button type="button" class="button" id="retry-button">Try loading again</button>
+    </section>
+
+    <!-- Designed empty state: index loaded, but it contains no decisions. -->
+    <section id="empty-state" class="notice" hidden>
+      <h2>No decisions recorded yet</h2>
+      <p>
+        The index loaded successfully, but it contains no decision records.
+        Once decisions are extracted from the GeltraxGT repositories and the
+        index is rebuilt, they will appear here with their evidence.
+      </p>
+    </section>
+
+    <div id="app" hidden>
+      <section class="ask" aria-labelledby="ask-heading">
+        <h2 id="ask-heading">Ask why</h2>
+        <form id="ask-form" novalidate>
+          <label for="ask-input">Your question about a past decision</label>
+          <div class="ask-row">
+            <input
+              type="search"
+              id="ask-input"
+              name="q"
+              autocomplete="off"
+              placeholder="Why did we…?"
+              aria-describedby="ask-hint">
+            <button type="submit" class="button button--primary" id="ask-button">Ask</button>
+          </div>
+          <p class="hint" id="ask-hint">
+            Searched locally with hybrid BM25 + TF-IDF over decision titles,
+            decisions, rationales and evidence quotes. Answers are quoted
+            records with source links — never generated text.
+          </p>
+        </form>
+
+        <div class="chips-block">
+          <p class="chips-label" id="chips-label">Example questions</p>
+          <ul class="chips" id="example-chips" aria-labelledby="chips-label">
+            <li>
+              <button type="button" class="chip">Why does CI Healer never auto-merge?</button>
+            </li>
+            <li>
+              <button type="button" class="chip">What happens when an algorithm is unknown?</button>
+            </li>
+            <li>
+              <button type="button" class="chip">Why extractive answers instead of generated?</button>
+            </li>
+            <li>
+              <button type="button" class="chip">Why publish under GeltraxGT?</button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="answers" aria-labelledby="answers-heading">
+        <h2 id="answers-heading">Answers</h2>
+        <p class="status" id="answer-status" role="status" aria-live="polite">
+          Ask a question above, or browse the full timeline below.
+        </p>
+
+        <!-- Honest no-record state: filled and shown by app.js when nothing
+             clears the relevance floor. The wording lives in app.js so the
+             closest topics can be named; this shell keeps the region in the
+             document from the start. -->
+        <div id="no-record" class="notice notice--no-record" hidden></div>
+
+        <div id="answers"></div>
+      </section>
+
+      <section class="timeline-section" aria-labelledby="timeline-heading">
+        <div class="timeline-head">
+          <h2 id="timeline-heading">Decision timeline</h2>
+          <div class="filter">
+            <label for="repo-filter">Filter timeline by repository</label>
+            <select id="repo-filter">
+              <option value="">All repositories</option>
+            </select>
+          </div>
+        </div>
+        <p class="status" id="timeline-status" role="status" aria-live="polite"></p>
+        <div id="timeline"></div>
+        <p class="notice notice--inline" id="timeline-empty" hidden>
+          No decisions from this repository are in the index. Choose
+          “All repositories” to see the full timeline.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>
+        Decision Memory is part of the Crazy Concepts series. Retrieval is
+        extractive (hybrid BM25 + TF-IDF, computed in your browser); there is
+        no LLM in this version and no network call beyond fetching the static
+        decision index. Evidence quotes are exact substrings of their source
+        documents, and each one links back to that source.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
