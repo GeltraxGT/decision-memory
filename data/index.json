@@ -1,0 +1,1266 @@
+{
+ "generated_at": "2026-12-12T13:28:35Z",
+ "owner": "GeltraxGT",
+ "repos": [
+  "3jsFun2",
+  "App_UI",
+  "Forge-A-Self-Evolving-Software-Engineering-System",
+  "Gmail-Dectection",
+  "School-Everything",
+  "School_App_UI",
+  "UiSkill-ParellyTest",
+  "agent-swarm-theatre",
+  "ci-healer",
+  "ci-healer-sandbox",
+  "decision-memory",
+  "paper-to-playable",
+  "skills-test",
+  "uniminute_New"
+ ],
+ "stats": {
+  "documents": 298,
+  "decisions": 58,
+  "by_repo": {
+   "3jsFun2": 2,
+   "App_UI": 27,
+   "Forge-A-Self-Evolving-Software-Engineering-System": 11,
+   "Gmail-Dectection": 20,
+   "School-Everything": 87,
+   "School_App_UI": 7,
+   "UiSkill-ParellyTest": 34,
+   "agent-swarm-theatre": 23,
+   "ci-healer": 32,
+   "ci-healer-sandbox": 7,
+   "decision-memory": 7,
+   "paper-to-playable": 19,
+   "skills-test": 15,
+   "uniminute_New": 7
+  },
+  "by_type": {
+   "comment": 3,
+   "commit": 247,
+   "issue": 14,
+   "pr": 17,
+   "readme": 17
+  },
+  "skipped_secret_documents": 0
+ },
+ "decisions": [
+  {
+   "id": "d0001",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "2026-07-19",
+   "title": "Deterministically (0 tokens) instead of the 1B looping on them",
+   "decision": "deterministically (0 tokens) instead of the 1B looping on them.",
+   "alternatives": [
+    "1B looping on them"
+   ],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "deterministically (0 tokens) instead of the 1B looping on them.",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/21d9ffecc4edd19ca2b30b33e194de14ffb65e44",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/21d9ffecc4edd19ca2b30b33e194de14ffb65e44",
+   "tags": [
+    "alternative"
+   ]
+  },
+  {
+   "id": "d0002",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "2026-07-19",
+   "title": "Feeds ONLY compiler errors back and patches instead of regenerating",
+   "decision": "Feeds ONLY compiler errors back and patches instead of regenerating.",
+   "alternatives": [
+    "regenerating"
+   ],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Feeds ONLY compiler errors back and patches instead of regenerating.",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/a1c9f3d3dc30644203f4e5d78f658b245fca881e",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/a1c9f3d3dc30644203f4e5d78f658b245fca881e",
+   "tags": [
+    "alternative",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0003",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "2026-07-19",
+   "title": "Switched all stages to minicpm5-1b (no dolphin)",
+   "decision": "Switched all stages to minicpm5-1b (no dolphin).",
+   "alternatives": [],
+   "rationale": "Bumped token budgets since the",
+   "evidence": [
+    {
+     "quote": "Switched all stages to minicpm5-1b (no dolphin).",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/e636561c36248dd7ad83e720edfbbc10427da462",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/e636561c36248dd7ad83e720edfbbc10427da462",
+   "tags": [
+    "change"
+   ]
+  },
+  {
+   "id": "d0004",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "2026-07-20",
+   "title": "1 (only 'go' matched) and is refused at 0 tokens",
+   "decision": "1 (only 'go' matched) and is refused at 0 tokens.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "1 (only 'go' matched) and is refused at 0 tokens.",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/5702a3a47257416caa93ba96a1e633ed05075c63",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/5702a3a47257416caa93ba96a1e633ed05075c63",
+   "tags": [
+    "rejection",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0005",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "2026-07-20",
+   "title": "Confidence gate: make the 1B say \"I don't know\" instead of inventing",
+   "decision": "Confidence gate: make the 1B say \"I don't know\" instead of inventing",
+   "alternatives": [
+    "inventing"
+   ],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Confidence gate: make the 1B say \"I don't know\" instead of inventing",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/5702a3a47257416caa93ba96a1e633ed05075c63",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/5702a3a47257416caa93ba96a1e633ed05075c63",
+   "tags": [
+    "alternative"
+   ]
+  },
+  {
+   "id": "d0006",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "2026-07-20",
+   "title": "Now refuses when evidence is absent",
+   "decision": "now refuses when evidence is absent.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "now refuses when evidence is absent.",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/5702a3a47257416caa93ba96a1e633ed05075c63",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/5702a3a47257416caa93ba96a1e633ed05075c63",
+   "tags": [
+    "rejection"
+   ]
+  },
+  {
+   "id": "d0007",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "2026-09-04",
+   "title": "Rather than the source of truth), then the 6-stage pipeline, then evidence",
+   "decision": "rather than the source of truth), then the 6-stage pipeline, then evidence.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "rather than the source of truth), then the 6-stage pipeline, then evidence.",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/55b03e30b863f316c18ff22f2bbdca45c74817d0",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/55b03e30b863f316c18ff22f2bbdca45c74817d0",
+   "tags": [
+    "alternative"
+   ]
+  },
+  {
+   "id": "d0008",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "2026-09-04",
+   "title": "~5x faster, zero tokens on mechanical errors), and the confidence gate refusing",
+   "decision": "~5x faster, zero tokens on mechanical errors), and the confidence gate refusing",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "~5x faster, zero tokens on mechanical errors), and the confidence gate refusing",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/55b03e30b863f316c18ff22f2bbdca45c74817d0",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/commit/55b03e30b863f316c18ff22f2bbdca45c74817d0",
+   "tags": [
+    "rejection"
+   ]
+  },
+  {
+   "id": "d0009",
+   "repo": "Gmail-Dectection",
+   "date": "2026-11-29",
+   "title": "Rule-based Q&A answering only from extracted data (why suspicious,",
+   "decision": "rule-based Q&A answering only from extracted data (why suspicious,",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "rule-based Q&A answering only from extracted data (why suspicious,",
+     "url": "https://github.com/GeltraxGT/Gmail-Dectection/commit/0d6325246f6f8dcc6d4220f688ceaad53413b28f",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Gmail-Dectection/commit/0d6325246f6f8dcc6d4220f688ceaad53413b28f",
+   "tags": [
+    "rule"
+   ]
+  },
+  {
+   "id": "d0010",
+   "repo": "Gmail-Dectection",
+   "date": "2026-11-30",
+   "title": "Removed the 'Pushes' section detailing remote repository and push method",
+   "decision": "Removed the 'Pushes' section detailing remote repository and push method.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Removed the 'Pushes' section detailing remote repository and push method.",
+     "url": "https://github.com/GeltraxGT/Gmail-Dectection/commit/b91241727c0a46842812908b5b13572c3d22a1bc",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Gmail-Dectection/commit/b91241727c0a46842812908b5b13572c3d22a1bc",
+   "tags": [
+    "change"
+   ]
+  },
+  {
+   "id": "d0011",
+   "repo": "agent-swarm-theatre",
+   "date": "2026-12-12",
+   "title": "An optional bring-your-own-key LLM hook may exist only if it is off by default,...",
+   "decision": "An optional bring-your-own-key LLM hook may exist only if it is off by default, clearly labelled, and never required for tests or shows.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "An optional bring-your-own-key LLM hook may exist only if it is off by default, clearly labelled, and never required for tests or shows.",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/CONTRACT.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/CONTRACT.md",
+   "tags": [
+    "default",
+    "rule",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0012",
+   "repo": "agent-swarm-theatre",
+   "date": "2026-12-12",
+   "title": "Integration: recorded shows, screenshots/GIF, full README",
+   "decision": "Full README: architecture, quickstart, how a show is made, honest limits, What it could become, Crazy Concepts #1-#5 links.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Full README: architecture, quickstart, how a show is made, honest limits, What it could become, Crazy Concepts #1-#5 links.",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/pull/7",
+     "type": "pr"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/pull/7",
+   "tags": [
+    "rule",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0013",
+   "repo": "agent-swarm-theatre",
+   "date": "2026-12-12",
+   "title": "README with architecture, quickstart, honest limits and series links",
+   "decision": "README with architecture, quickstart, honest limits and series links.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "README with architecture, quickstart, honest limits and series links.",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/commit/4960f584aa440039427013788dd29c5411d28320",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/commit/4960f584aa440039427013788dd29c5411d28320",
+   "tags": [
+    "rule",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0014",
+   "repo": "agent-swarm-theatre",
+   "date": "2026-12-12",
+   "title": "Slice A: orchestrator, agents, event log",
+   "decision": "Failures come from real test execution against the code the builder wrote; fixer patches are selected by diagnosing real failing output, honest give-up otherwise.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Failures come from real test execution against the code the builder wrote; fixer patches are selected by diagnosing real failing output, honest give-up otherwise.",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/pull/4",
+     "type": "pr"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/pull/4",
+   "tags": [
+    "decision",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0015",
+   "repo": "agent-swarm-theatre",
+   "date": "2026-12-12",
+   "title": "Slice C: restore executable bit on bin/theatre (API replay dropped mode)",
+   "decision": "Slice C: restore executable bit on bin/theatre (API replay dropped mode)",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Slice C: restore executable bit on bin/theatre (API replay dropped mode)",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/commit/73a34c4877adbb04270e71e78f55e9542b92e179",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/commit/73a34c4877adbb04270e71e78f55e9542b92e179",
+   "tags": [
+    "change"
+   ]
+  },
+  {
+   "id": "d0016",
+   "repo": "agent-swarm-theatre",
+   "date": "2026-12-12",
+   "title": "Slices must not edit coordinator-owned files except to fix a broken link they introduced",
+   "decision": "Slices must not edit coordinator-owned files except to fix a broken link they introduced.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Slices must not edit coordinator-owned files except to fix a broken link they introduced.",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/CONTRACT.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/CONTRACT.md",
+   "tags": [
+    "adoption",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0017",
+   "repo": "agent-swarm-theatre",
+   "date": "2026-12-12",
+   "title": "Spec edge cases; fixer patches are selected only by diagnosis rules",
+   "decision": "spec edge cases; fixer patches are selected only by diagnosis rules",
+   "alternatives": [],
+   "rationale": "matching real failing test output, and honestly refuse otherwise.",
+   "evidence": [
+    {
+     "quote": "spec edge cases; fixer patches are selected only by diagnosis rules",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/commit/0b5dfd0e8b03e8d171cd365240f16bff01d826bd",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/commit/0b5dfd0e8b03e8d171cd365240f16bff01d826bd",
+   "tags": [
+    "decision",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0018",
+   "repo": "agent-swarm-theatre",
+   "date": "2026-12-12",
+   "title": "`elapsed_ms` is monotonic milliseconds since run start and never decreases",
+   "decision": "`elapsed_ms` is monotonic milliseconds since run start and never decreases.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "`elapsed_ms` is monotonic milliseconds since run start and never decreases.",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/CONTRACT.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/CONTRACT.md",
+   "tags": [
+    "rule"
+   ]
+  },
+  {
+   "id": "d0019",
+   "repo": "ci-healer",
+   "date": "2026-12-12",
+   "title": "Integration: full README, real demo data, screenshots",
+   "decision": "Full README (architecture, quickstart, safety rails, honest limits, What it could become), dashboard data from the real sandbox demo runs (3 fix PRs green, 1 refusal), dashboard screenshots.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Full README (architecture, quickstart, safety rails, honest limits, What it could become), dashboard data from the real sandbox demo runs (3 fix PRs green, 1 refusal), dashboard screenshots.",
+     "url": "https://github.com/GeltraxGT/ci-healer/pull/7",
+     "type": "pr"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer/pull/7",
+   "tags": [
+    "rule",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0020",
+   "repo": "ci-healer",
+   "date": "2026-12-12",
+   "title": "Open_fix_pr branches ci-healer/fix-{run_id}-{class}, writes the allowlisted files,...",
+   "decision": "open_fix_pr branches ci-healer/fix-{run_id}-{class}, writes the allowlisted files, commits, pushes, gh pr create; refuses secret-ish/traversal/empty plans before any command runs.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "open_fix_pr branches ci-healer/fix-{run_id}-{class}, writes the allowlisted files, commits, pushes, gh pr create; refuses secret-ish/traversal/empty plans before any command runs.",
+     "url": "https://github.com/GeltraxGT/ci-healer/commit/e24b1179a3d8a74edb748405d342f3e2e8ff90dc",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer/commit/e24b1179a3d8a74edb748405d342f3e2e8ff90dc",
+   "tags": [
+    "rejection"
+   ]
+  },
+  {
+   "id": "d0021",
+   "repo": "ci-healer",
+   "date": "2026-12-12",
+   "title": "Slice B: diagnosis engine + allowlisted fixes + CLI",
+   "decision": "Rule-based diagnosis for 9 failure classes, allowlisted fix generators with hard safety rails (diff cap, secret-path refusal, refused classes), CLI watch/diagnose/heal with dry-run default and offline --log-file modes.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Rule-based diagnosis for 9 failure classes, allowlisted fix generators with hard safety rails (diff cap, secret-path refusal, refused classes), CLI watch/diagnose/heal with dry-run default and offline --log-file modes.",
+     "url": "https://github.com/GeltraxGT/ci-healer/pull/5",
+     "type": "pr"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer/pull/5",
+   "tags": [
+    "rejection",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0022",
+   "repo": "ci-healer",
+   "date": "2026-12-12",
+   "title": "Slice B: diagnosis engine + fix generators + safety rails + CLI",
+   "decision": "md: rule-based classification with evidence+confidence, allowlisted fix generators, hard safety rails (dry-run default, diff cap, never secrets/permissions, refusals), optional BYO-key LLM hook off by default.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "md: rule-based classification with evidence+confidence, allowlisted fix generators, hard safety rails (dry-run default, diff cap, never secrets/permissions, refusals), optional BYO-key LLM hook off by default.",
+     "url": "https://github.com/GeltraxGT/ci-healer/issues/2",
+     "type": "issue"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer/issues/2",
+   "tags": [
+    "default",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0023",
+   "repo": "ci-healer",
+   "date": "2026-12-12",
+   "title": "Summary stats (entries, PRs opened, refused, green), newest-first table with...",
+   "decision": "Summary stats (entries, PRs opened, refused, green), newest-first table with class/action badges and confidence bars, class/action filters, honest empty state and file:// fetch fallback message.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Summary stats (entries, PRs opened, refused, green), newest-first table with class/action badges and confidence bars, class/action filters, honest empty state and file:// fetch fallback message.",
+     "url": "https://github.com/GeltraxGT/ci-healer/commit/7c10fe61258fd948107efa070a06e7675a4267b4",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer/commit/7c10fe61258fd948107efa070a06e7675a4267b4",
+   "tags": [
+    "rejection",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0024",
+   "repo": "ci-healer-sandbox",
+   "date": "2026-12-12",
+   "title": "CI Healer diagnosed this failure but **refused to open a fix PR**",
+   "decision": "CI Healer diagnosed this failure but **refused to open a fix PR**.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "CI Healer diagnosed this failure but **refused to open a fix PR**.",
+     "url": "https://github.com/GeltraxGT/ci-healer-sandbox/issues/4",
+     "type": "issue"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer-sandbox/issues/4",
+   "tags": [
+    "rejection"
+   ]
+  },
+  {
+   "id": "d0025",
+   "repo": "ci-healer-sandbox",
+   "date": "2026-12-12",
+   "title": "Fixes touching secrets, credentials, or permission scopes are always refused",
+   "decision": "Fixes touching secrets, credentials, or permission scopes are always refused.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Fixes touching secrets, credentials, or permission scopes are always refused.",
+     "url": "https://github.com/GeltraxGT/ci-healer-sandbox/issues/4",
+     "type": "issue"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer-sandbox/issues/4",
+   "tags": [
+    "rejection",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0026",
+   "repo": "ci-healer-sandbox",
+   "date": "2026-12-12",
+   "title": "[ci-healer] Fix missing-dependency: Add requests to requirements.txt (import of...",
+   "decision": "** CI Healer never auto-merges: this PR stays open until a human reviews the change and merges it (or closes it) themselves.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "** CI Healer never auto-merges: this PR stays open until a human reviews the change and merges it (or closes it) themselves.",
+     "url": "https://github.com/GeltraxGT/ci-healer-sandbox/pull/1",
+     "type": "pr"
+    },
+    {
+     "quote": "** CI Healer never auto-merges: this PR stays open until a human reviews the change and merges it (or closes it) themselves.",
+     "url": "https://github.com/GeltraxGT/ci-healer-sandbox/pull/2",
+     "type": "pr"
+    },
+    {
+     "quote": "** CI Healer never auto-merges: this PR stays open until a human reviews the change and merges it (or closes it) themselves.",
+     "url": "https://github.com/GeltraxGT/ci-healer-sandbox/pull/3",
+     "type": "pr"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer-sandbox/pull/1",
+   "tags": [
+    "retention",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0027",
+   "repo": "ci-healer-sandbox",
+   "date": "2026-12-12",
+   "title": "[ci-healer] Refusal report: test-assertion in run 48944498649 (seeded scenario)",
+   "decision": "Decide on the fix manually \u2014 this class of failure needs a judgement call the agent is not allowed to make.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Decide on the fix manually \u2014 this class of failure needs a judgement call the agent is not allowed to make.",
+     "url": "https://github.com/GeltraxGT/ci-healer-sandbox/issues/4",
+     "type": "issue"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer-sandbox/issues/4",
+   "tags": [
+    "decision",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0028",
+   "repo": "decision-memory",
+   "date": "2026-12-12",
+   "title": "\" \u2192 extractive, cited answer + decision timeline",
+   "decision": "\" \u2192 extractive, cited answer + decision timeline.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "\" \u2192 extractive, cited answer + decision timeline.",
+     "url": "https://github.com/GeltraxGT/decision-memory/blob/main/CONTRACT.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/decision-memory/blob/main/CONTRACT.md",
+   "tags": [
+    "decision"
+   ]
+  },
+  {
+   "id": "d0029",
+   "repo": "decision-memory",
+   "date": "2026-12-12",
+   "title": "Decision Memory \u2014 build contract (binding)",
+   "decision": "Decision Memory \u2014 build contract (binding)",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Decision Memory \u2014 build contract (binding)",
+     "url": "https://github.com/GeltraxGT/decision-memory/blob/main/CONTRACT.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/decision-memory/blob/main/CONTRACT.md",
+   "tags": [
+    "decision"
+   ]
+  },
+  {
+   "id": "d0030",
+   "repo": "decision-memory",
+   "date": "2026-12-12",
+   "title": "No LLM required; optional BYO-key hook off by default,",
+   "decision": "No LLM required; optional BYO-key hook off by default,",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "No LLM required; optional BYO-key hook off by default,",
+     "url": "https://github.com/GeltraxGT/decision-memory/blob/main/CONTRACT.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/decision-memory/blob/main/CONTRACT.md",
+   "tags": [
+    "default",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0031",
+   "repo": "decision-memory",
+   "date": "2026-12-12",
+   "title": "Scaffold: Decision Memory (Crazy Concepts)",
+   "decision": "scaffold: Decision Memory (Crazy Concepts)",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "scaffold: Decision Memory (Crazy Concepts)",
+     "url": "https://github.com/GeltraxGT/decision-memory/commit/6e617c1d1f1e82dddfd5fff19bf9d26177777f4c",
+     "type": "commit"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/decision-memory/commit/6e617c1d1f1e82dddfd5fff19bf9d26177777f4c",
+   "tags": [
+    "decision"
+   ]
+  },
+  {
+   "id": "d0032",
+   "repo": "decision-memory",
+   "date": "2026-12-12",
+   "title": "Slice A: ingest + decision extraction + secret scan",
+   "decision": "py (decision records with exact-substring evidence quotes), decisions/secrets.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "py (decision records with exact-substring evidence quotes), decisions/secrets.",
+     "url": "https://github.com/GeltraxGT/decision-memory/issues/1",
+     "type": "issue"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/decision-memory/issues/1",
+   "tags": [
+    "decision"
+   ]
+  },
+  {
+   "id": "d0033",
+   "repo": "paper-to-playable",
+   "date": "2026-12-12",
+   "title": "Integration: real-paper demos, gallery, full README",
+   "decision": "json with real entries and verbatim evidence, screenshots verified in headless Chromium, full README with catalogue/honest limits, CONTRACT entry-point fix (bin/playable).",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "json with real entries and verbatim evidence, screenshots verified in headless Chromium, full README with catalogue/honest limits, CONTRACT entry-point fix (bin/playable).",
+     "url": "https://github.com/GeltraxGT/paper-to-playable/pull/7",
+     "type": "pr"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/paper-to-playable/pull/7",
+   "tags": [
+    "rule",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0034",
+   "repo": "paper-to-playable",
+   "date": "2026-12-12",
+   "title": "Network failure must degrade honestly (abstract-only paper",
+   "decision": "Network failure must degrade honestly (abstract-only paper",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Network failure must degrade honestly (abstract-only paper",
+     "url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/CONTRACT.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/CONTRACT.md",
+   "tags": [
+    "rule",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0035",
+   "repo": "paper-to-playable",
+   "date": "2026-12-12",
+   "title": "Slice A: ingest + extraction + classifier",
+   "decision": "tex, arXiv id/URL with cache), section/parameter extraction with evidence quotes, rule-based family classifier with confidence + honest refusal.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "tex, arXiv id/URL with cache), section/parameter extraction with evidence quotes, rule-based family classifier with confidence + honest refusal.",
+     "url": "https://github.com/GeltraxGT/paper-to-playable/issues/1",
+     "type": "issue"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/paper-to-playable/issues/1",
+   "tags": [
+    "rule",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0036",
+   "repo": "paper-to-playable",
+   "date": "2026-12-12",
+   "title": "Used to suggest a family for refused papers; off by default, labelled",
+   "decision": "used to suggest a family for refused papers; off by default, labelled",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "used to suggest a family for refused papers; off by default, labelled",
+     "url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/CONTRACT.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/CONTRACT.md",
+   "tags": [
+    "rejection",
+    "default",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0037",
+   "repo": "3jsFun2",
+   "date": "",
+   "title": "Guarded building, and activate the comms station \u2014 in any order you choose",
+   "decision": "guarded building, and activate the comms station \u2014 in any order you choose.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "guarded building, and activate the comms station \u2014 in any order you choose.",
+     "url": "https://github.com/GeltraxGT/3jsFun2/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/3jsFun2/blob/main/README.md",
+   "tags": [
+    "decision"
+   ]
+  },
+  {
+   "id": "d0038",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "",
+   "title": "10+ (stdlib only \u2014 no pip packages required) |",
+   "decision": "10+ (stdlib only \u2014 no pip packages required) |",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "10+ (stdlib only \u2014 no pip packages required) |",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/blob/main/README.md",
+   "tags": [
+    "rule"
+   ]
+  },
+  {
+   "id": "d0039",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "",
+   "title": "5` it refuses outright at zero tokens",
+   "decision": "5` it refuses outright at zero tokens.",
+   "alternatives": [],
+   "rationale": "Generic words (`go`, `auth`, `cache`) are stripped so \"Kafka in Go\" can't score just because *go* matched the Go docs.",
+   "evidence": [
+    {
+     "quote": "5` it refuses outright at zero tokens.",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/blob/main/README.md",
+   "tags": [
+    "rejection"
+   ]
+  },
+  {
+   "id": "d0040",
+   "repo": "Forge-A-Self-Evolving-Software-Engineering-System",
+   "date": "",
+   "title": "\u2705 **Measured experiments** (`experiments/`) \u2014 real numbers, not claims: the model's...",
+   "decision": "\u2705 **Measured experiments** (`experiments/`) \u2014 real numbers, not claims: the model's operating envelope (reliable up to ~1 function / ~30 lines / ~250 tokens), deterministic-first repair (v2: 3\u20134/6 tasks, ~5\u00d7 faster, zero tokens on mechanical errors), and the gate experiment (JWT grounded, Kafka refused, Redis Streams answered \"I DON'T KNOW\").",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "\u2705 **Measured experiments** (`experiments/`) \u2014 real numbers, not claims: the model's operating envelope (reliable up to ~1 function / ~30 lines / ~250 tokens), deterministic-first repair (v2: 3\u20134/6 tasks, ~5\u00d7 faster, zero tokens on mechanical errors), and the gate experiment (JWT grounded, Kafka refused, Redis Streams answered \"I DON'T KNOW\").",
+     "url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Forge-A-Self-Evolving-Software-Engineering-System/blob/main/README.md",
+   "tags": [
+    "rejection"
+   ]
+  },
+  {
+   "id": "d0041",
+   "repo": "Gmail-Dectection",
+   "date": "",
+   "title": "Choose **Extension options**",
+   "decision": "choose **Extension options**.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "choose **Extension options**.",
+     "url": "https://github.com/GeltraxGT/Gmail-Dectection/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Gmail-Dectection/blob/main/README.md",
+   "tags": [
+    "decision"
+   ]
+  },
+  {
+   "id": "d0042",
+   "repo": "Gmail-Dectection",
+   "date": "",
+   "title": "Configured, and header checks stay UNVERIFIED",
+   "decision": "configured, and header checks stay UNVERIFIED.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "configured, and header checks stay UNVERIFIED.",
+     "url": "https://github.com/GeltraxGT/Gmail-Dectection/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Gmail-Dectection/blob/main/README.md",
+   "tags": [
+    "retention",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0043",
+   "repo": "Gmail-Dectection",
+   "date": "",
+   "title": "Honest limits (read before trusting it)",
+   "decision": "Honest limits (read before trusting it)",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Honest limits (read before trusting it)",
+     "url": "https://github.com/GeltraxGT/Gmail-Dectection/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/Gmail-Dectection/blob/main/README.md",
+   "tags": [
+    "rule",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0044",
+   "repo": "School-Everything",
+   "date": "",
+   "title": "(max 40), with trade-offs, a recommended shortlist, and honest limits",
+   "decision": "(max 40), with trade-offs, a recommended shortlist, and honest limits",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "(max 40), with trade-offs, a recommended shortlist, and honest limits",
+     "url": "https://github.com/GeltraxGT/School-Everything/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/School-Everything/blob/main/README.md",
+   "tags": [
+    "rule",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0045",
+   "repo": "School-Everything",
+   "date": "",
+   "title": "**Archived 2026-12-07:** the 15 directions are superseded by the single connected...",
+   "decision": "**Archived 2026-12-07:** the 15 directions are superseded by the single connected product (tokens in `Scratch-build/packages/design-tokens/`, Flutter `apps/mobile`, web `apps/web`) and kept for reference only \u2014 no new work.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "**Archived 2026-12-07:** the 15 directions are superseded by the single connected product (tokens in `Scratch-build/packages/design-tokens/`, Flutter `apps/mobile`, web `apps/web`) and kept for reference only \u2014 no new work.",
+     "url": "https://github.com/GeltraxGT/School-Everything/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/School-Everything/blob/main/README.md",
+   "tags": [
+    "retention",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0046",
+   "repo": "School-Everything",
+   "date": "",
+   "title": "Scratch (Go backend, Flutter app, 15 design directions to choose from)",
+   "decision": "scratch (Go backend, Flutter app, 15 design directions to choose from).",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "scratch (Go backend, Flutter app, 15 design directions to choose from).",
+     "url": "https://github.com/GeltraxGT/School-Everything/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/School-Everything/blob/main/README.md",
+   "tags": [
+    "decision"
+   ]
+  },
+  {
+   "id": "d0047",
+   "repo": "UiSkill-ParellyTest",
+   "date": "",
+   "title": "** Its 314 skills are reference only, never",
+   "decision": "** Its 314 skills are reference only, never",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "** Its 314 skills are reference only, never",
+     "url": "https://github.com/GeltraxGT/UiSkill-ParellyTest/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/UiSkill-ParellyTest/blob/main/README.md",
+   "tags": [
+    "rule"
+   ]
+  },
+  {
+   "id": "d0048",
+   "repo": "agent-swarm-theatre",
+   "date": "",
+   "title": "Instead of returning `None`; and invalid URLs were accepted instead of",
+   "decision": "instead of returning `None`; and invalid URLs were accepted instead of",
+   "alternatives": [
+    "returning `None"
+   ],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "instead of returning `None`; and invalid URLs were accepted instead of",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/README.md",
+   "tags": [
+    "alternative"
+   ]
+  },
+  {
+   "id": "d0049",
+   "repo": "agent-swarm-theatre",
+   "date": "",
+   "title": "It honestly fails rather than blindly applying a known-good version",
+   "decision": "it honestly fails rather than blindly applying a known-good version.",
+   "alternatives": [
+    "blindly applying a known-good version"
+   ],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "it honestly fails rather than blindly applying a known-good version.",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/README.md",
+   "tags": [
+    "alternative",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0050",
+   "repo": "agent-swarm-theatre",
+   "date": "",
+   "title": "`run_failed`) instead of improvising",
+   "decision": "`run_failed`) instead of improvising.",
+   "alternatives": [
+    "improvising"
+   ],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "`run_failed`) instead of improvising.",
+     "url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/agent-swarm-theatre/blob/main/README.md",
+   "tags": [
+    "alternative"
+   ]
+  },
+  {
+   "id": "d0051",
+   "repo": "ci-healer",
+   "date": "",
+   "title": "Add a second opinion; it is off by default, never required, and its",
+   "decision": "add a second opinion; it is off by default, never required, and its",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "add a second opinion; it is off by default, never required, and its",
+     "url": "https://github.com/GeltraxGT/ci-healer/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer/blob/main/README.md",
+   "tags": [
+    "default",
+    "rule"
+   ]
+  },
+  {
+   "id": "d0052",
+   "repo": "ci-healer",
+   "date": "",
+   "title": "Anything else is refused with a reason",
+   "decision": "Anything else is refused with a reason.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Anything else is refused with a reason.",
+     "url": "https://github.com/GeltraxGT/ci-healer/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer/blob/main/README.md",
+   "tags": [
+    "rejection"
+   ]
+  },
+  {
+   "id": "d0053",
+   "repo": "ci-healer",
+   "date": "",
+   "title": "Exit codes: `0` diagnosed/healed, `2` refused, `1` error",
+   "decision": "Exit codes: `0` diagnosed/healed, `2` refused, `1` error.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "Exit codes: `0` diagnosed/healed, `2` refused, `1` error.",
+     "url": "https://github.com/GeltraxGT/ci-healer/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/ci-healer/blob/main/README.md",
+   "tags": [
+    "rejection"
+   ]
+  },
+  {
+   "id": "d0054",
+   "repo": "decision-memory",
+   "date": "",
+   "title": "Answers from issues, PRs, reviews, commits and README decision sections \u2014",
+   "decision": "answers from issues, PRs, reviews, commits and README decision sections \u2014",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "answers from issues, PRs, reviews, commits and README decision sections \u2014",
+     "url": "https://github.com/GeltraxGT/decision-memory/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/decision-memory/blob/main/README.md",
+   "tags": [
+    "decision"
+   ]
+  },
+  {
+   "id": "d0055",
+   "repo": "decision-memory",
+   "date": "",
+   "title": "Plus a decision timeline",
+   "decision": "plus a decision timeline.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "plus a decision timeline.",
+     "url": "https://github.com/GeltraxGT/decision-memory/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/decision-memory/blob/main/README.md",
+   "tags": [
+    "decision"
+   ]
+  },
+  {
+   "id": "d0056",
+   "repo": "paper-to-playable",
+   "date": "",
+   "title": "Refuses and names the closest match instead of guessing",
+   "decision": "refuses and names the closest match instead of guessing.",
+   "alternatives": [
+    "guessing"
+   ],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "refuses and names the closest match instead of guessing.",
+     "url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/README.md",
+   "tags": [
+    "alternative",
+    "rejection"
+   ]
+  },
+  {
+   "id": "d0057",
+   "repo": "paper-to-playable",
+   "date": "",
+   "title": "States, and honestly refuses papers whose algorithm it doesn't know",
+   "decision": "states, and honestly refuses papers whose algorithm it doesn't know.",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "states, and honestly refuses papers whose algorithm it doesn't know.",
+     "url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/README.md",
+   "tags": [
+    "rejection",
+    "honesty"
+   ]
+  },
+  {
+   "id": "d0058",
+   "repo": "paper-to-playable",
+   "date": "",
+   "title": "Stub for refused papers: off by default, never required, and it",
+   "decision": "stub for refused papers: off by default, never required, and it",
+   "alternatives": [],
+   "rationale": "",
+   "evidence": [
+    {
+     "quote": "stub for refused papers: off by default, never required, and it",
+     "url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/README.md",
+     "type": "readme"
+    }
+   ],
+   "source_url": "https://github.com/GeltraxGT/paper-to-playable/blob/main/README.md",
+   "tags": [
+    "rejection",
+    "default",
+    "rule"
+   ]
+  }
+ ]
+}
